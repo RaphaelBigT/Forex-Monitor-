@@ -5,43 +5,43 @@
  "pairs": {
   "EUR/USD": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   },
   "GBP/USD": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   },
   "USD/JPY": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   },
   "XAU/USD": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   },
   "AUD/USD": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   },
   "USD/CAD": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   },
   "USD/CHF": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   },
   "NZD/USD": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   },
   "EUR/JPY": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   },
   "GBP/JPY": {
    "tf": "1h",
-   "last": 1796396400000
+   "last": 1796421600000
   }
  },
  "trades": [
@@ -53,8 +53,9 @@
    "kind": "regular",
    "signalT": "2026-12-04 15:00:00",
    "atr": 0.002235714285714293,
-   "status": "open",
-   "stop": 1.4309389285714285
+   "status": "skipped",
+   "stop": 1.4309389285714285,
+   "how": "the stop would be wider than 4 average candle ranges"
   }
  ],
  "calendar": {
