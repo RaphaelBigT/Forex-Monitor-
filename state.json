@@ -1,46 +1,116 @@
 {
- "seen": [],
+ "seen": [
+  "USD/CAD|1h|2026-12-04 15:00:00|bear|regular"
+ ],
  "pairs": {
   "EUR/USD": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   },
   "GBP/USD": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   },
   "USD/JPY": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   },
   "XAU/USD": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   },
   "AUD/USD": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   },
   "USD/CAD": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   },
   "USD/CHF": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   },
   "NZD/USD": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   },
   "EUR/JPY": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   },
   "GBP/JPY": {
    "tf": "1h",
-   "last": 1796364000000
+   "last": 1796396400000
   }
  },
- "trades": []
+ "trades": [
+  {
+   "id": "USD/CAD|1h|2026-12-04 15:00:00|bear|regular",
+   "pair": "USD/CAD",
+   "tf": "1h",
+   "side": "bear",
+   "kind": "regular",
+   "signalT": "2026-12-04 15:00:00",
+   "atr": 0.002235714285714293,
+   "status": "open",
+   "stop": 1.4309389285714285
+  }
+ ],
+ "calendar": {
+  "fetchedAt": 1796400092745,
+  "maxT": 1796396400000,
+  "events": [
+   {
+    "t": 1796000700000,
+    "cur": "JPY",
+    "title": "BOJ Gov Ueda Speaks"
+   },
+   {
+    "t": 1796045400000,
+    "cur": "CAD",
+    "title": "GDP m/m"
+   },
+   {
+    "t": 1796112900000,
+    "cur": "AUD",
+    "title": "RBA Gov Bullock Speaks"
+   },
+   {
+    "t": 1796171400000,
+    "cur": "AUD",
+    "title": "GDP q/q"
+   },
+   {
+    "t": 1796196600000,
+    "cur": "CHF",
+    "title": "CPI m/m"
+   },
+   {
+    "t": 1796391000000,
+    "cur": "CAD",
+    "title": "Employment Change"
+   },
+   {
+    "t": 1796391000000,
+    "cur": "CAD",
+    "title": "Unemployment Rate"
+   },
+   {
+    "t": 1796391000000,
+    "cur": "USD",
+    "title": "Average Hourly Earnings m/m"
+   },
+   {
+    "t": 1796391000000,
+    "cur": "USD",
+    "title": "Non-Farm Employment Change"
+   },
+   {
+    "t": 1796391000000,
+    "cur": "USD",
+    "title": "Unemployment Rate"
+   }
+  ]
+ }
 }
